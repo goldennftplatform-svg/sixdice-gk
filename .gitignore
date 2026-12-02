@@ -1,0 +1,14 @@
+# build output
+out/
+build/
+result
+result-*
+*.lgx
+*.wasm
+
+# local module data
+module_data/
+
+# editors and operating systems
+.DS_Store
+Thumbs.db

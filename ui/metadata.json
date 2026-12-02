@@ -1,0 +1,26 @@
+{
+  "name": "sixdice",
+  "display_name": "SixDice",
+  "icon": "icon.png",
+  "version": "0.2.0",
+  "type": "ui_qml",
+  "category": "games",
+  "description": "Six dice, three rolls, fifteen categories, thirteen rounds against a deterministic opponent. The upper half pays the dice and 84 or more earns 35; the lower half pays the card and 180 or more earns 20; the highest total wins. Every hand is proven with proof of work, a win can claim an RLN membership, and scores go to the leaderboard. Built on gamekit, the Logos game SDK",
+  "view": "qml/Main.qml",
+  "dependencies": [
+    "sixdice_core"
+  ],
+  "nix": {
+    "packages": {
+      "build": [],
+      "runtime": []
+    },
+    "external_libraries": [],
+    "cmake": {
+      "find_packages": [],
+      "extra_sources": [],
+      "extra_include_dirs": [],
+      "extra_link_libraries": []
+    }
+  }
+}
